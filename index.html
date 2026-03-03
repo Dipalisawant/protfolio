@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dipali Savant | Cloud & DevOps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+ margin:0;
+ background:#0d0d0f;
+ color:#e6e6e6;
+ font-family:'Inter',sans-serif;
+ display:flex;
+ justify-content:center;
+}
+
+/* MAIN CONTAINER */
+.container{
+ display:flex;
+ width:85%;
+ max-width:1200px;
+ padding:60px 0;
+ gap:40px;
+ justify-content:center;
+ margin:auto;
+}
+
+/* LEFT PANEL */
+.sidebar{
+ width:270px;
+ background:#211f1ffc;
+ border:1px solid #2a2a2d;
+ border-radius:22px;
+ padding:32px 26px;
+ display:flex;
+ flex-direction:column;
+ position:sticky;
+ top:35px;
+ height:88vh;
+ box-shadow:0 0 35px rgba(0,0,0,.6);
+ transition:.3s;
+}
+
+.sidebar:hover{
+ box-shadow:0 0 55px rgba(0,0,0,.9);
+}
+
+/* PROFILE */
+.profileBox{
+ width:170px;
+ height:170px;
+ margin:auto;
+}
+
+.profileImage{
+ width:170px;
+ height:170px;
+ border-radius:14px;
+ object-fit:cover;
+ border:2px solid #2c231d;
+}
+
+/* TEXT */
+.profileBelow{
+ text-align:center;
+ margin-top:12px;
+}
+
+.pname{
+ font-size:18px;
+ font-weight:900;
+ color:#ffffff;
+}
+
+.prole{
+ font-size:12px;
+ color:#c9c9c9;
+ background:#1c1d21;
+ padding:6px 12px;
+ border-radius:10px;
+ display:inline-block;
+ margin-top:6px;
+}
+
+/* DIVIDER */
+.divider{
+ width:100%;
+ height:1px;
+ background:#2c2c2f;
+ border-radius:20px;
+ margin:28px 0 18px 0;
+}
+
+/* CONTACT */
+.contactContainer{
+ display:flex;
+ flex-direction:column;
+ gap:18px;
+}
+
+.contactItem{
+ display:flex;
+ align-items:flex-start;
+ gap:10px;
+}
+
+.contactIcon{
+ width:36px;
+ height:36px;
+ border-radius:10px;
+ background:#1b1c20;
+ border:1px solid #2f2f32;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ font-size:16px;
+ color:#f1c451;
+}
+
+.contactLabel{
+ font-size:10px;
+ letter-spacing:1px;
+ color:#bdbdbd;
+}
+
+.contactValue{
+ font-size:13px;
+ color:#ffffff;
+ opacity:.9;
+}
+
+.contactValue a{
+ color:white;
+ text-decoration:none;
+}
+.contactValue a:hover{
+ text-decoration:underline;
+}
+
+/* SOCIAL */
+.socialTitle{
+ margin-top:20px;
+ font-size:11px;
+ color:#cfcfcf;
+ letter-spacing:1px;
+}
+
+.social{
+ margin-top:8px;
+ display:flex;
+ gap:12px;
+}
+
+.icon{
+ width:38px;
+ height:38px;
+ background:#1b1c20;
+ border:1px solid #2f2f32;
+ border-radius:12px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ cursor:pointer;
+ font-size:18px;
+ color:#eccc5c;
+ transition:0.25s;
+}
+
+.icon:hover{
+ background:#eccc5c;
+ color:#000;
+ transform:translateY(-3px);
+}
+
+/* RIGHT CONTENT */
+.content{
+ flex:1;
+}
+
+.section{
+ background:#211f1ffc;
+ border:1px solid #2a2a2d;
+ border-radius:22px;
+ padding:34px;
+ margin-bottom:32px;
+ transition:.3s;
+}
+
+.section:hover{
+ border:1px solid #3a3a3d;
+ box-shadow:0 0 40px rgba(0,0,0,.7);
+}
+
+.section h2{
+ margin:0 0 8px 0;
+ font-size:22px;
+ color:#ffffff;
+ position:relative;
+}
+
+.section h2::after{
+ content:"";
+ width:60px;
+ height:3px;
+ background:#f1c451;
+ position:absolute;
+ bottom:-6px;
+ left:0;
+ border-radius:20px;
+}
+
+.section p{
+ color:#d6d6d6;
+ line-height:1.9;
+ font-size:14.5px;
+}
+
+/* SKILLS GRID */
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+ gap:18px;
+}
+
+.card{
+ background:#211f1ffc;
+ border:1px solid #0a0a10;
+ border-radius:16px;
+ padding:18px;
+ color:#ffffff;
+ transition:.25s;
+}
+
+.card:hover{
+ transform:translateY(-4px);
+ border:1px solid #f1c451;
+ box-shadow:0 0 30px rgba(0,0,0,.7);
+}
+
+.tag{
+ background:#1d1e22;
+ padding:6px 12px;
+ border-radius:40px;
+ border:1px solid #3a3a3d;
+ color:#f1c451;
+ font-size:12px;
+ margin-right:6px;
+}
+
+button{
+ padding:10px 16px;
+ border-radius:8px;
+ border:1px solid #f1c451;
+ background:#1d1e22;
+ color:white;
+ cursor:pointer;
+ margin-top:10px;
+ transition:.25s;
+}
+
+button:hover{
+ background:#f1c451;
+ color:#000;
+ transform:translateY(-2px);
+}
+
+/* MOBILE */
+@media(max-width:950px){
+ .container{flex-direction:column;}
+ .sidebar{width:100%;height:auto;position:relative;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LEFT PANEL -->
+<div class="sidebar">
+
+<div class="profileBox">
+  <img src="Porfile.jpeg" class="profileImage">
+</div>
+
+<div class="profileBelow">
+  <span class="pname">Dipali Savant</span>
+  <span class="prole">Cloud & DevOps Enthusiast</span>
+</div>
+
+<div class="divider"></div>
+
+<div class="contactContainer">
+
+<div class="contactItem">
+<div class="contactIcon"><i class="fa-solid fa-envelope"></i></div>
+<div>
+<div class="contactLabel">EMAIL</div>
+<div class="contactValue"><a href="mailto:mahajanbhushan2005@gmail.com">dipalisawant9686@gmail.com</a></div>
+</div>
+</div>
+
+<div class="contactItem">
+<div class="contactIcon"><i class="fa-solid fa-phone"></i></div>
+<div>
+<div class="contactLabel">PHONE</div>
+<div class="contactValue">+91 8788229982</div>
+</div>
+</div>
+
+<div class="contactItem">
+<div class="contactIcon"><i class="fa-solid fa-cake-candles"></i></div>
+<div>
+<div class="contactLabel">DATE OF BIRTH</div>
+<div class="contactValue">07 Feb 2001</div>
+</div>
+</div>
+
+<div class="contactItem">
+<div class="contactIcon"><i class="fa-solid fa-location-dot"></i></div>
+<div>
+<div class="contactLabel">LOCATION</div>
+<div class="contactValue">Pune, Maharashtra, India</div>
+</div>
+</div>
+
+</div>
+
+<div class="divider"></div>
+
+<div class="socialTitle">CONNECT</div>
+
+<div class="social">
+<div class="icon" onclick="window.open('mailto:dipalisawant9686@gmail.com')">
+<i class="fa-solid fa-envelope"></i>
+</div>
+
+<div class="icon" onclick="window.open('https://github.com/Dipalisawant')">
+<i class="fa-brands fa-github"></i>
+</div>
+
+<div class="icon" onclick="window.open('https://www.linkedin.com/in/dipali-savant/')">
+<i class="fa-brands fa-linkedin"></i>
+</div>
+</div>
+
+</div>
+
+<!-- RIGHT CONTENT -->
+<div class="content">
+
+<div class="section">
+<h2>About</h2>
+<p>
+Cloud isn’t just infrastructure to me — it’s a playground for automation, scalability, and innovation.
+<br><br>
+I’m a Cloud & DevOps Engineer focused on building resilient, secure, and fully automated systems on AWS. From containerization with Docker to orchestration with Kubernetes and CI/CD automation, I love creating pipelines and infrastructures that eliminate manual effort and accelerate delivery.
+<br><br>
+My mindset is simple:
+Build fast. Automate smart. Monitor proactively. Improve continuously.
+<br><br>
+I take ownership, solve problems end-to-end, and never stop learning. Whether it’s Infrastructure as Code, deployment automation, or observability, I’m always looking for better ways to engineer reliable systems.
+<br><br>
+And when I’m not optimizing pipelines?
+You’ll probably find me exploring new places or enjoying a good conversation over a cup of coffee.
+</p>
+</div>
+
+<div class="section">
+<h2>Skills</h2>
+
+<div class="grid">
+
+<div class="card">
+<b>Cloud</b>
+<p>AWS • Azure</p>
+</div>
+
+<div class="card">
+<b>DevOps</b>
+<p>Docker • Kubernetes • Terraform • Jenkins • GitHub Actions</p>
+</div>
+
+<div class="card">
+<b>Systems & Monitoring</b>
+<p>Linux • Shell • Prometheus • CloudWatch</p>
+</div>
+
+<div class="card">
+<b>Databases</b>
+<p>RDS • DynamoDB • MySQL</p>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<h2>Projects</h2>
+
+<div class="card">
+  <h3>Kubernetes CI/CD Pipeline using AWS EKS</h3>
+  <p>
+    Designed and deployed a CI/CD pipeline integrating GitHub, Docker,
+    Jenkins, and Kubernetes on Amazon EKS. Used Helm for deployments and
+    Prometheus & Grafana for monitoring.
+  </p>
+
+  <div class="tech-stack">
+    <span class="tag">AmazonEKS</span><span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Helm</span><span class="tag">Prometheus</span><span class="tag">Grafana</span><br>
+  <button>View Project</button>
+  </div>
+
+  <br>
+
+<div class="card">
+<b>AWS Three Tier Web Architecture</b>
+<p>Designed and deployed scalable AWS architecture...</p>
+<span class="tag">AWS</span><span class="tag">VPC</span><span class="tag">RDS</span><br>
+<button>View Project</button>
+</div>
+
+<br>
+
+<div class="card">
+<b>CI/CD Pipeline Automation using Jenkins</b>
+<p> Designed and implemented an automated CI/CD pipeline using Jenkins.
+    Integrated GitHub for source control, built Docker images, and deployed
+    the application to AWS EC2 automatically after successful build.</p>
+<span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">AWS EC2</span><span class="tag">ShellScripting</span><br>
+<button>View Project</button>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Journey</h2>
+<p>BE Graduate → Pursuing MCA → Cloud & DevOps Professional</p>
+</div>
+
+</div>
+</div>
+</body>
+</html>
